@@ -39,8 +39,8 @@ export default function Prizes() {
           "
         >
           <NeonCard
-            title="🏆 Prize Worth ₹1,00,000/-"
-            description="Total prize pool of ₹1,00,000 including cash rewards, trophies, certificates and exciting goodies."
+            title="🏆 Prize Worth ₹10,000/-"
+            description="Total prize pool of ₹10,000/- including trophies, certificates and exciting goodies."
             accent="cyan"
           />
         </div>

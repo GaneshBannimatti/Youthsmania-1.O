@@ -3,7 +3,6 @@ import { useNavigate } from "react-router-dom";
 import SparkleNavbar from "./SparkleNavbar";
 
 import svmaLogo from "../assets/svma.jpeg";
-import codefiestaLogo from "../assets/codefiesta.png";
 import newlogo from "../assets/newlogo.png";
 
 export default function Navbar() {
@@ -13,7 +12,7 @@ export default function Navbar() {
     "Home",
     "About",
     "Prizes",
-    "Themes",
+  
     "Timeline",
     "Team",
     "Contact",
@@ -22,7 +21,7 @@ export default function Navbar() {
   const [activeItem, setActiveItem] = useState("Home");
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const formLink = "https://forms.gle/whti4Cuq522zndsW9";
+  const formLink = "https://tinyurl.com/YOUTHSMANIA-1-O";
 
   const scrollToSection = (name) => {
     setMobileOpen(false);
@@ -77,11 +76,6 @@ export default function Navbar() {
             className="h-8 sm:h-10 md:h-12"
           />
 
-          <img
-            src={codefiestaLogo}
-            alt="CodeFiesta"
-            className="h-8 sm:h-12 md:h-14"
-          />
 
           <img
             src={newlogo}

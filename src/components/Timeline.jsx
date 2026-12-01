@@ -2,35 +2,18 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const day1Events = [
-  { time: "09:30 AM", title: "Reporting", icon: "📌" },
-  { time: "10:00 AM", title: "Registration", icon: "📝" },
-  { time: "10:30 AM", title: "Inauguration", icon: "🎉" },
-  { time: "11:00 AM", title: "Coding Begins", icon: "🚀" },
-  { time: "02:00 PM", title: "Lunch", icon: "🍽️" },
-  { time: "04:30 PM", title: "Tea Break", icon: "☕" },
-  { time: "06:00 PM", title: "1st Round Observation", icon: "🏆" },
-  { time: "08:30 PM", title: "Dinner", icon: "🍛" },
-  { time: "09:30 PM", title: "Fun Events", icon: "🎮" },
-  { time: "11:00 PM", title: "2nd Round", icon: "🔁" },
-];
-
-const day2Events = [
-  { time: "01:00 AM", title: "Fun Events", icon: "😄" },
-  { time: "03:00 AM", title: "Midnight Tea", icon: "🌙" },
-  { time: "04:00 AM", title: "Snacks", icon: "🍪" },
-  { time: "06:00 AM", title: "Morning Tea", icon: "☀️" },
-  { time: "08:00 AM", title: "Breakfast", icon: "🍳" },
-  { time: "11:00 AM", title: "Final Round", icon: "🏅" },
-  {
-    time: "12:30 PM",
-    title: "Winner Announcement & Valedictory & Prizes",
-    icon: "🎊",
-  },
+  { time: "08:30 AM", title: "Reporting", icon: "📌" },
+  { time: "08:45 AM", title: "Registration", icon: "📝" },
+  { time: "09:00 AM", title: "Inauguration", icon: "🎉" },
+  { time: "10:00 AM"  , title: "Event Begins", icon: "🚀" },
+  { time: "01:00 PM", title: "Lunch", icon: "🍽️" },
+  { time: "01:30 PM", title: "Next Round Begins", icon: "🔄" },
+  { time: "04:00 PM", title: "Valedictory & Prizes", icon: "🏆" },
 ];
 
 export default function Timeline() {
   const [day, setDay] = useState(1);
-  const events = day === 1 ? day1Events : day2Events;
+  const events = day === 1 ? day1Events : [];
 
   return (
     <section
@@ -53,7 +36,7 @@ export default function Timeline() {
           mb-8 sm:mb-10
         "
       >
-         Hackathon <span className="text-cyan-400">Timeline</span>
+         Youthsmania 1.O <span className="text-cyan-400">Timeline</span>
       </h2>
 
       {/* Day Switch */}
@@ -69,7 +52,7 @@ export default function Timeline() {
             justify-center
           "
         >
-          {["March 13th", "March 14th"].map((label, i) => (
+          {["December 3oth"].map((label, i) => (
             <button
               key={label}
               onClick={() => setDay(i + 1)}

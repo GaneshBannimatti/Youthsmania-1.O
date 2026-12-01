@@ -8,7 +8,7 @@ import rulebook from "../assets/rulebook.pdf";   // ✅ import PDF
 export default function Hero() {
   const heroRef = useRef(null);
 
-  const formLink = "https://forms.gle/whti4Cuq522zndsW9";
+  const formLink = "https://tinyurl.com/YOUTHSMANIA-1-O";
 
   useEffect(() => {
     if (!heroRef.current) return;
@@ -66,7 +66,7 @@ export default function Hero() {
               drop-shadow-[0_0_40px_rgba(34,211,238,0.6)]
             "
           >
-            CODEFIESTA 6.0
+            YOUTHSMANIA 1.O
           </span>
         </h1>
 
@@ -80,8 +80,7 @@ export default function Hero() {
             text-xs sm:text-sm md:text-lg lg:text-xl
           "
         >
-          A 24-Hour National Level Hackathon to build, innovate,
-          and compete with the brightest minds.
+          A college level fest to build, innovate and  compete with the brightest minds.
         </p>
 
         {/* Countdown */}

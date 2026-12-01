@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 export default function Countdown() {
 
   // ✅ NEW DATE → 13 March 2026, 9:00 AM
-  const eventDate = new Date("2026-03-13T09:00:00").getTime();
+  const eventDate = new Date("2026-12-30T00:00:00+05:30").getTime(); // Adjusted to IST (UTC+5:30)
 
   const [timeLeft, setTimeLeft] = useState({});
 
