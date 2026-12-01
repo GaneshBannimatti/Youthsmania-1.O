@@ -7,11 +7,9 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Prizes from "./components/Prizes";
-import Themes from "./components/Themes";
 import Timeline from "./components/Timeline";
 import Team from "./components/Team";
 import Memories from "./components/Memories";
-import Sponsors from "./components/Sponsors";
 import Footer from "./components/Footer";
 import RegistrationForm from "./components/RegistrationForm";
 import Payment from "./components/Payment";
@@ -32,11 +30,9 @@ function MainSite() {
         <Hero />
         <About />
         <Prizes />
-        <Themes />
         <Timeline />
         <Team />
         <Memories />
-        <Sponsors />
       </main>
 
       <Footer />
