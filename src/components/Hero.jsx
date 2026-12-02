@@ -4,8 +4,8 @@ import { gsap } from "gsap";
 import Countdown from "./Countdown";
 import RippleLoader from "./RippleLoader";
 
-import rulebook from "../assets/rulebook.pdf";
-import gameRules from "../assets/Sponsorship.pdf";
+import rulebookPDF from "../assets/rulebook.pdf";
+import gameRulesPDF from "../assets/Sponsorship.pdf";
 
 export default function Hero() {
   const heroRef = useRef(null);
@@ -112,9 +112,9 @@ export default function Hero() {
             Register
           </button>
 
-          {/* Rulebook */}
+          {/* Rulebook PDF */}
           <a
-            href={rulebook}
+            href={rulebookPDF}
             target="_blank"
             rel="noopener noreferrer"
             className="
@@ -134,9 +134,9 @@ export default function Hero() {
             Rulebook
           </a>
 
-          {/* Game Rules */}
+          {/* Game Rules PDF */}
           <a
-            href={gameRules}
+            href={gameRulesPDF}
             target="_blank"
             rel="noopener noreferrer"
             className="
