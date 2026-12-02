@@ -52,7 +52,7 @@ export default function Timeline() {
             justify-center
           "
         >
-          {["December 3oth"].map((label, i) => (
+          {["December 30th"].map((label, i) => (
             <button
               key={label}
               onClick={() => setDay(i + 1)}

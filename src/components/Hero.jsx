@@ -1,9 +1,11 @@
+
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import Countdown from "./Countdown";
 import RippleLoader from "./RippleLoader";
 
-import rulebook from "../assets/rulebook.pdf";   // ✅ import PDF
+import rulebook from "../assets/rulebook.pdf";
+import gameRules from "../assets/gameRules.pdf";
 
 export default function Hero() {
   const heroRef = useRef(null);
@@ -80,7 +82,7 @@ export default function Hero() {
             text-xs sm:text-sm md:text-lg lg:text-xl
           "
         >
-          A college level fest to build, innovate and  compete with the brightest minds.
+          Young Minds, Infinite Mania.
         </p>
 
         {/* Countdown */}
@@ -130,6 +132,28 @@ export default function Hero() {
             "
           >
             Rulebook
+          </a>
+
+          {/* Game Rules */}
+          <a
+            href={gameRules}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="
+              px-6 sm:px-8
+              py-2.5 sm:py-3
+              rounded-full
+              border-2 border-cyan-400
+              text-cyan-400
+              font-medium
+              text-sm sm:text-base
+              hover:bg-cyan-400
+              hover:text-black
+              hover:shadow-[0_0_30px_rgba(34,211,238,0.8)]
+              transition
+            "
+          >
+            Game Rules
           </a>
 
         </div>

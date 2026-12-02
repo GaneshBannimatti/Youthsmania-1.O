@@ -99,14 +99,14 @@ export default function Footer() {
               </li>
 
               <li className="flex justify-between whitespace-nowrap">
-                <span>Sanket Gangi</span>
+                <span>Sanket Ganji</span>
                 <a href="tel:+918217852412" className="text-gray-500 hover:text-cyan-400">
                   +91 82178 52412
                 </a>
               </li>
 
               <li className="flex justify-between whitespace-nowrap">
-                <span>Shankar</span>
+                <span>Shankar Kammar</span>
                 <a href="tel:+919035528726" className="text-gray-500 hover:text-cyan-400">
                   +91 91081 05491
                 </a>
