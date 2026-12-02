@@ -5,7 +5,7 @@ import Countdown from "./Countdown";
 import RippleLoader from "./RippleLoader";
 
 import rulebook from "../assets/rulebook.pdf";
-import gameRules from "../assets/gameRules.pdf";
+import gameRules from "../assets/Sponsorship.pdf";
 
 export default function Hero() {
   const heroRef = useRef(null);
